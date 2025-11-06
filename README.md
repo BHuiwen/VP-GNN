@@ -1,5 +1,5 @@
 # VP-GNN
-This is the code for our paper 
+This is the code for paper 
 **Augmenting Message Passing with Virtual Paths via Effective Resistance**.
 
 
@@ -45,7 +45,7 @@ The arguments we consider in our paper:
 - `model`:
     - `VPaugGCN`, `VPaugGIN`
 - `num_path`:
-    - `[5, 10, 15, 20, 25, 30]
+    - [5, 10, 15, 20, 25, 30]
 - `device`:
     - gpu number
 
